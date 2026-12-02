@@ -1,0 +1,39 @@
+name: Monitor de pisos
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"   # cada 10 minutos (GitHub a veces lo retrasa unos minutos)
+  workflow_dispatch: {}       # botón "Run workflow" para probarlo a mano
+
+permissions:
+  contents: write   # guardar state.json (qué anuncios ya se vieron)
+  issues: write     # crear un aviso por cada piso nuevo
+
+concurrency:
+  group: monitor-pisos
+  cancel-in-progress: false
+
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Crear etiqueta "piso" (solo la primera vez)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh label create piso --color F9D0C4 --description "Piso nuevo que cumple los filtros" --repo "$GITHUB_REPOSITORY" 2>/dev/null || true
+
+      - name: Buscar pisos nuevos
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 monitor.py
+
+      - name: Guardar memoria de anuncios vistos
+        run: |
+          git config user.name "monitor-pisos"
+          git config user.email "monitor-pisos@users.noreply.github.com"
+          git add state.json
+          git diff --cached --quiet || git commit -m "estado $(date -u +%H:%M)"
+          git push || (git pull --rebase && git push)
