@@ -122,11 +122,19 @@
 "web:https://www.onixrenta.com/viviendas/6052.piso-de-138m2-4-habitaciones-y-2-banos-en-sant-marti-barcelona.html": 1796248100,
 "web:https://www.onixrenta.com/viviendas/5788.piso-de-57m2-1-habitaciones-y-1-banos-en-sant-marti-barcelona.html": 1796248100,
 "web:https://www.onixrenta.com/viviendas/5737.piso-de-92m2-2-habitaciones-y-2-banos-en-sant-marti-barcelona.html": 1796248100,
-"web:https://www.onixrenta.com/viviendas/5071.piso-de-113m2-4-habitaciones-y-2-banos-en-clot-barcelona.html": 1796248100
+"web:https://www.onixrenta.com/viviendas/5071.piso-de-113m2-4-habitaciones-y-2-banos-en-clot-barcelona.html": 1796248100,
+"fotocasa:191567622": 1796332459,
+"web:https://www.onixrenta.com/viviendas/6643.duplex-de-103m2-2-habitaciones-y-2-banos-en-provencals-del-poblenou-barcelona.html": 1796332487,
+"web:https://www.onixrenta.com/viviendas/6612.piso-de-115m2-3-habitaciones-y-2-banos-en-finestrelles-esplugues-de-llobregat-esplugues-de-llobregat.html": 1796332488,
+"web:https://www.onixrenta.com/viviendas/6604.piso-de-114m2-2-habitaciones-y-2-banos-en-finestrelles-esplugues-de-llobregat-esplugues-de-llobregat.html": 1796332489,
+"web:https://www.onixrenta.com/viviendas/6466.piso-de-79m2-3-habitaciones-y-2-banos-en-martorell-martorell.html": 1796332491,
+"web:https://www.onixrenta.com/viviendas/5860.piso-de-100m2-2-habitaciones-y-2-banos-en-sant-marti-barcelona.html": 1796332492,
+"web:https://www.onixrenta.com/viviendas/5244.piso-de-106m2-4-habitaciones-y-2-banos-en-la-dreta-eixample-barcelona.html": 1796332494,
+"web:https://www.onixrenta.com/viviendas/5238.piso-de-106m2-4-habitaciones-y-2-banos-en-la-dreta-eixample-barcelona.html": 1796332499
 },
 "first_run_done": true,
-"last_run": "2026-12-02 21:48:21 UTC",
+"last_run": "2026-12-03 21:15:01 UTC",
 "last_errors": [
-"milanuncios: HTTP 405 en https://www.milanuncios.com/alquiler-de-pisos-en-barcelona-barcelona/?hasta=1250&dormitorios=2&orden=date"
+"milanuncios: HTTP 403 en https://www.milanuncios.com/alquiler-de-pisos-en-barcelona-barcelona/?hasta=1250&dormitorios=2&orden=date"
 ]
 }
