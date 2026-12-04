@@ -135,8 +135,8 @@
 "pisos:66747676081.105600": 1796380975
 },
 "first_run_done": true,
-"last_run": "2026-12-04 10:43:17 UTC",
+"last_run": "2026-12-04 19:29:26 UTC",
 "last_errors": [
-"milanuncios: HTTP 403 en https://www.milanuncios.com/alquiler-de-pisos-en-barcelona-barcelona/?hasta=1250&dormitorios=2&orden=date"
+"milanuncios: HTTP 405 en https://www.milanuncios.com/alquiler-de-pisos-en-barcelona-barcelona/?hasta=1250&dormitorios=2&orden=date"
 ]
 }
