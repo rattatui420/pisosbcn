@@ -130,10 +130,12 @@
 "web:https://www.onixrenta.com/viviendas/6466.piso-de-79m2-3-habitaciones-y-2-banos-en-martorell-martorell.html": 1796332491,
 "web:https://www.onixrenta.com/viviendas/5860.piso-de-100m2-2-habitaciones-y-2-banos-en-sant-marti-barcelona.html": 1796332492,
 "web:https://www.onixrenta.com/viviendas/5244.piso-de-106m2-4-habitaciones-y-2-banos-en-la-dreta-eixample-barcelona.html": 1796332494,
-"web:https://www.onixrenta.com/viviendas/5238.piso-de-106m2-4-habitaciones-y-2-banos-en-la-dreta-eixample-barcelona.html": 1796332499
+"web:https://www.onixrenta.com/viviendas/5238.piso-de-106m2-4-habitaciones-y-2-banos-en-la-dreta-eixample-barcelona.html": 1796332499,
+"fotocasa:191576957": 1796380966,
+"pisos:66747676081.105600": 1796380975
 },
 "first_run_done": true,
-"last_run": "2026-12-03 21:15:01 UTC",
+"last_run": "2026-12-04 10:43:17 UTC",
 "last_errors": [
 "milanuncios: HTTP 403 en https://www.milanuncios.com/alquiler-de-pisos-en-barcelona-barcelona/?hasta=1250&dormitorios=2&orden=date"
 ]
