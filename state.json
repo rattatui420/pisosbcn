@@ -132,11 +132,12 @@
 "web:https://www.onixrenta.com/viviendas/5244.piso-de-106m2-4-habitaciones-y-2-banos-en-la-dreta-eixample-barcelona.html": 1796332494,
 "web:https://www.onixrenta.com/viviendas/5238.piso-de-106m2-4-habitaciones-y-2-banos-en-la-dreta-eixample-barcelona.html": 1796332499,
 "fotocasa:191576957": 1796380966,
-"pisos:66747676081.105600": 1796380975
+"pisos:66747676081.105600": 1796380975,
+"fotocasa:191585290": 1796436140
 },
 "first_run_done": true,
-"last_run": "2026-12-04 19:29:26 UTC",
+"last_run": "2026-12-05 02:02:49 UTC",
 "last_errors": [
-"milanuncios: HTTP 405 en https://www.milanuncios.com/alquiler-de-pisos-en-barcelona-barcelona/?hasta=1250&dormitorios=2&orden=date"
+"milanuncios: HTTP 403 en https://www.milanuncios.com/alquiler-de-pisos-en-barcelona-barcelona/?hasta=1250&dormitorios=2&orden=date"
 ]
 }
