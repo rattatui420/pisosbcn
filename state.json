@@ -141,11 +141,13 @@
 "pisos:66675740091.518209": 1796941474,
 "pisos:60012362531.109200": 1796989487,
 "pisos:64168455096.101800": 1796989487,
-"pisos:63370092147.105600": 1796989487
+"pisos:63370092147.105600": 1796989487,
+"fotocasa:191633744": 1797050149,
+"fotocasa:191634141": 1797050149
 },
 "first_run_done": true,
-"last_run": "2026-12-11 11:45:06 UTC",
+"last_run": "2026-12-12 04:36:16 UTC",
 "last_errors": [
-"milanuncios: HTTP 405 en https://www.milanuncios.com/alquiler-de-pisos-en-barcelona-barcelona/?hasta=1250&dormitorios=2&orden=date"
+"milanuncios: HTTP 403 en https://www.milanuncios.com/alquiler-de-pisos-en-barcelona-barcelona/?hasta=1250&dormitorios=2&orden=date"
 ]
 }
