@@ -153,8 +153,8 @@
 "web:https://www.onixrenta.com/viviendas/5899.piso-de-62m2-1-habitaciones-y-1-banos-en-sant-marti-barcelona.html": 1797525472
 },
 "first_run_done": true,
-"last_run": "2026-12-17 16:37:54 UTC",
+"last_run": "2026-12-17 20:48:58 UTC",
 "last_errors": [
-"milanuncios: HTTP 403 en https://www.milanuncios.com/alquiler-de-pisos-en-barcelona-barcelona/?hasta=1250&dormitorios=2&orden=date"
+"milanuncios: HTTP 405 en https://www.milanuncios.com/alquiler-de-pisos-en-barcelona-barcelona/?hasta=1250&dormitorios=2&orden=date"
 ]
 }
