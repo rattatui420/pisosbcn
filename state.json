@@ -149,10 +149,11 @@
 "fotocasa:191645645": 1797257529,
 "pisos:69199713934.500120": 1797334427,
 "fotocasa:191460087": 1797437291,
-"pisos:70021426264.109200": 1797502132
+"pisos:70021426264.109200": 1797502132,
+"web:https://www.onixrenta.com/viviendas/5899.piso-de-62m2-1-habitaciones-y-1-banos-en-sant-marti-barcelona.html": 1797525472
 },
 "first_run_done": true,
-"last_run": "2026-12-17 10:09:13 UTC",
+"last_run": "2026-12-17 16:37:54 UTC",
 "last_errors": [
 "milanuncios: HTTP 403 en https://www.milanuncios.com/alquiler-de-pisos-en-barcelona-barcelona/?hasta=1250&dormitorios=2&orden=date"
 ]
