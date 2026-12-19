@@ -156,8 +156,8 @@
 "fotocasa:191693387": 1797627657
 },
 "first_run_done": true,
-"last_run": "2026-12-19 05:40:26 UTC",
+"last_run": "2026-12-19 11:02:32 UTC",
 "last_errors": [
-"milanuncios: HTTP 405 en https://www.milanuncios.com/alquiler-de-pisos-en-barcelona-barcelona/?hasta=1250&dormitorios=2&orden=date"
+"milanuncios: HTTP 403 en https://www.milanuncios.com/alquiler-de-pisos-en-barcelona-barcelona/?hasta=1250&dormitorios=2&orden=date"
 ]
 }
