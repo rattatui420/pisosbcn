@@ -155,10 +155,11 @@
 "pisos:70082999582.104700": 1797592540,
 "fotocasa:191693387": 1797627657,
 "fotocasa:191706924": 1797868823,
-"pisos:70039425624.109200": 1797868829
+"pisos:70039425624.109200": 1797868829,
+"pisos:70078062141.106400": 1797962629
 },
 "first_run_done": true,
-"last_run": "2026-12-22 11:16:44 UTC",
+"last_run": "2026-12-22 18:04:09 UTC",
 "last_errors": [
 "milanuncios: HTTP 403 en https://www.milanuncios.com/alquiler-de-pisos-en-barcelona-barcelona/?hasta=1250&dormitorios=2&orden=date"
 ]
