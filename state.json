@@ -164,11 +164,12 @@
 "pisos:70028006814.106400": 1798297972,
 "fotocasa:191738436": 1798389029,
 "pisos:70035627348.109200": 1798444640,
-"web:https://www.assessoriabalista.com/resultados-de-busqueda/?es_type%5B0%5D=206": 1798796082
+"web:https://www.assessoriabalista.com/resultados-de-busqueda/?es_type%5B0%5D=206": 1798796082,
+"pisos:70847702425.105600": 1798825415
 },
 "first_run_done": true,
-"last_run": "2027-01-01 09:34:45 UTC",
+"last_run": "2027-01-01 17:43:55 UTC",
 "last_errors": [
-"milanuncios: HTTP 403 en https://www.milanuncios.com/alquiler-de-pisos-en-barcelona-barcelona/?hasta=1250&dormitorios=2&orden=date"
+"milanuncios: HTTP 405 en https://www.milanuncios.com/alquiler-de-pisos-en-barcelona-barcelona/?hasta=1250&dormitorios=2&orden=date"
 ]
 }
